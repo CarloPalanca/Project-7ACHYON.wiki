@@ -17,7 +17,7 @@ A high-speed line follower robot equipped with a 3-channel sensor array for accu
 ---
 
 ## 📚 Quick Links
-- [Setup Guide](Setup-Guide)  
+- [Setup Guide](🧰-Setup-Guide---Installation)
 - [Hardware Architecture](Hardware-Architecture)  
 - [Usage and Operation](Usage-and-Operation)  
 - [Security and Safety](Security-and-Safety)  
