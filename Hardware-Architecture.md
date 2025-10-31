@@ -1,12 +1,8 @@
 ---
 
 # ⚡ **Hardware Architecture**
-
-```markdown
-# ⚡ Hardware Architecture
-
 This section details the physical and electronic design of the Smart Sumo Robot.
-```
+
 ---
 
 ## 🧱 Components
@@ -15,6 +11,7 @@ This section details the physical and electronic design of the Smart Sumo Robot.
 ---
 
 ## 🔋 System Diagram
+```
 BAT 2S (7.4V) ── Main Switch ── Fuse ──+--------------------+
                                       |                    |
                                       +─> L293D MOTOR VIN  |─> DC Motors (left/right)
@@ -27,6 +24,7 @@ BAT 2S (7.4V) ── Main Switch ── Fuse ──+--------------------+
                                      GND (common)
 Signal: Arduino digital PWM/DIR pins ──> L293D inputs
 Sensors -> Arduino analog/digital pins
+```
 
 ---
 
