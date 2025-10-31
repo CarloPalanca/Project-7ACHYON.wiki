@@ -6,6 +6,10 @@
 
 A high-speed line follower robot equipped with a 3-channel sensor array for accurate path tracking. Programmed using efficient truth-table logic, it delivers quick, stable, and precise responses, making it an ideal platform for testing speed optimization and control algorithms in autonomous navigation.
 
+Here is an early version of the prototype using logic gates. The most recent version can be found in the README of this repository.
+
+https://github.com/user-attachments/assets/a8aa4266-0ae5-4233-ae23-625753ffd9c0
+
 ---
 
 ## ⚙️ Key Features
