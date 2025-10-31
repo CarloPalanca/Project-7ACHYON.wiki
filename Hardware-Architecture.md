@@ -6,7 +6,7 @@
 # ⚡ Hardware Architecture
 
 This section details the physical and electronic design of the Smart Sumo Robot.
-
+```
 ---
 
 ## 🧱 Components
